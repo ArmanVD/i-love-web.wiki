@@ -11,4 +11,12 @@ Waarom zou je een flexbox willen hebben in plaats van een grid?
 Duplicaten van voorkant kaart naar achterkant kaart
 Andere taal toevoegen als tekst
 
+Donderdag 5 September
+
+Code veranderd voor card flip.
+Werkt nog niet helemaal naar behoren.
+
+Wat kan ik veranderen zodat het wel werkt?
+Lukt mij dit voor morgen?
+
 
