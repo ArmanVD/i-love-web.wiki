@@ -19,4 +19,22 @@ Werkt nog niet helemaal naar behoren.
 Wat kan ik veranderen zodat het wel werkt?
 Lukt mij dit voor morgen?
 
+Vrijdag 6 September
+
+Card flip gelukt
+Farsi tekst toegevoegd
+Design nog niet responsive
+
+Design responsive maken
+
+Maandag 9 September
+
+Squad page canvas gemaakt
+Sketch gemaakt
+Onderzoek gedaan TTH
+
+Multipage maken
+Hover blur maken
+
+Hoe maak je meerdere pagina's
 
