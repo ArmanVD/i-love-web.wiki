@@ -38,3 +38,11 @@ Hover blur maken
 
 Hoe maak je meerdere pagina's
 
+Dinsdag 10 September
+
+CSS Grid
+@media
+Fracties
+
+
+
