@@ -44,5 +44,16 @@ CSS Grid
 @media
 Fracties
 
+Maandag 23 september
+
+Qatar Museums uitgekozen om website voor te maken
+Briefing en debriefing gehouden
+
+hoe je een briefing houdt
+hoe je debriefing houdt
+infinite canvas
+
+hoe maak je een infinite canvas
+
 
 
