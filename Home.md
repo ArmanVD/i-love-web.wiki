@@ -55,5 +55,14 @@ infinite canvas
 
 hoe maak je een infinite canvas
 
+Vrijdag 27 september
+Feedback gekregen van Larissa, Issues die geschreven waren geclosed https://github.com/ArmanVD/the-client-website/issues?q=is%3Aissue+is%3Aclosed
+Verder gewerkt aan de HTML van de page https://github.com/ArmanVD/the-client-website/blob/main/index.html
+
+Vragen:
+
+Hoe werkt die Infinite Canvas?
+Hoe kan ik het menu implementeren zodat deze als je er op klikt de hele page overneemt?
+Hoe kan ik ervoor zorgen dat je met 1 klik naar de arabische site kan gaan?
 
 
