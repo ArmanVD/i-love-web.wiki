@@ -65,4 +65,13 @@ Hoe werkt die Infinite Canvas?
 Hoe kan ik het menu implementeren zodat deze als je er op klikt de hele page overneemt?
 Hoe kan ik ervoor zorgen dat je met 1 klik naar de arabische site kan gaan?
 
+Maandag 30 September
+
+Aan de slag geweest met verschillende vormen van layouts in CSS
+
+Order
+Masonry Layout
+Float Layout
+
+Voor mijn QatarMuseums website zal ik de Masonry layout nodig gaan hebben
 
