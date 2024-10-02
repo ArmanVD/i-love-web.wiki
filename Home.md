@@ -75,3 +75,13 @@ Float Layout
 
 Voor mijn QatarMuseums website zal ik de Masonry layout nodig gaan hebben
 
+Woensdag 2 oktober
+
+Hoe ems en rems werken
+font sizes
+font weight
+
+clamp en vi
+
+Mijn "infinite canvas" onderzoeken
+
