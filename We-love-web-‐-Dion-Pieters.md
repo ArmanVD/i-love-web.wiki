@@ -1,0 +1,16 @@
+Wie gaat mijn portfolio ontwerpen? Ik?
+Heb ik nog een oud portfolio?
+Wie gaat mijn portfolio bekijken?
+Wat wil ik op mijn portfolio laten zien?
+Hoeveel tijd moet ik aan mijn portfolio besteden?
+Waar heb ik een portfolio voor nodig?
+
+Moet een developer kunnen designen en moet een designer kunnen developen?
+
+Moet ieder element op je site een vorm van animatie hebben?
+
+Is je eigen portfolio het slechtste product dat je ooit op gaat leveren?
+
+https://easings.net/
+
+https://www.powerhouse-company.com/
