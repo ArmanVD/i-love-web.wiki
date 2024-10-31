@@ -85,3 +85,5 @@ clamp en vi
 
 Mijn "infinite canvas" onderzoeken
 
+Links gebruiken in plaats van buttons
+
