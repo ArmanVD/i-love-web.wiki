@@ -31,3 +31,23 @@ Aspecten die veel aan bod kwamen waren:
 * CLS (Cumulative Layout Shift): verplaatsing van de baan als gevolg van het laden van zwaardere elementen.
 * CWV (Core Web Vitals): de drie kernstatistieken die Google als het belangrijkst beschouwt. Deze omvatten weergave van het grootste deel van de inhoud, tijd tot eerste interactiviteit en cumulatieve inhoudverplaatsing (LCP, FID, CLS).
 
+Dit is nog maar een klein gedeelte van alle informatie die gedeeld is. Ik ga nog een samenvating maken met alle informatie die ik gekregen heb, deze zal ik hierop delen wanneer die af is.
+
+## 18 November 2024
+
+Vandaag zijn we verder gegaan met typografie en hebben we verdere informatie gekregen over diverse CSS Units. Ook hebben we onze eigen font gemaakt. en deze aan onze i-love-web page toegevoegd d.m.v. 
+
+`@font-face {
+    font-family: 'Crazytime';
+    src: url('Crazytime.otp') format('opentype');
+}
+
+body {
+    font-family: 'Crazytime', Arial, sans-serif;
+}`
+
+De dingen die ik vandaag geleerd heb zijn:
+* Hoe je zelf een font download en deze toevoegd op de website
+* Hoe je `@font-face` moet gebruiken
+
+Verder ga ik werken aan de website van de opdrachtgever. Bij performance.now heb ik kennis opgedaan hoe je het beste fonts kunt gebruiken op een website om deze zo performant mogelijk te maken.
