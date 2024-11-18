@@ -37,14 +37,14 @@ Dit is nog maar een klein gedeelte van alle informatie die gedeeld is. Ik ga nog
 
 Vandaag zijn we verder gegaan met typografie en hebben we verdere informatie gekregen over diverse CSS Units. Ook hebben we onze eigen font gemaakt. en deze aan onze i-love-web page toegevoegd d.m.v. 
 
-` @font-face {
-    font-family: 'Crazytime';
-    src: url('Crazytime.otp') format('opentype');
-}
+`@font-face {`
+    `font-family: 'Crazytime';`
+    `src: url('Crazytime.otp') format('opentype');`
+`}`
 
-body {
-    font-family: 'Crazytime', Arial, sans-serif;
-} `
+`body {`
+    `font-family: 'Crazytime', Arial, sans-serif;`
+`}`
 
 De dingen die ik vandaag geleerd heb zijn:
 * Hoe je zelf een font download en deze toevoegd op de website
