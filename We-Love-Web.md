@@ -24,3 +24,5 @@ https://www.powerhouse-company.com/
 Presi Parrot
 
 1950 eerste speech naar text
+
+Elevenlabs.io
