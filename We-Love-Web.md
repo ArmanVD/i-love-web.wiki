@@ -18,3 +18,9 @@ Is je eigen portfolio het slechtste product dat je ooit op gaat leveren?
 https://easings.net/
 
 https://www.powerhouse-company.com/
+
+## Dave Bitter
+
+Presi Parrot
+
+1950 eerste speech naar text
