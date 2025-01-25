@@ -7,7 +7,7 @@
 #### School gerelateerd
 
 * Vaker (optijd) komen
-* Jaar 1 afronden met 60 studiepunten, het liefst cum laude ;)
+* Jaar 1 afronden met 60 studiepunten
 * Meer werken tijdens school
 * Meer werken in vrije tijd
 
