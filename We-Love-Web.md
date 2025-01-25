@@ -2,12 +2,12 @@
 
 ## Nicolas Garnier
 
-** About Nicolas Garnier **
+*About Nicolas Garnier*
 
 Nicolas started freelancing in 2018. He collaborates with agencies, products, and start-ups on websites, apps, and everything related to code. His main focus is on animations and interactions.
 He builds stunning websites using technologies such as JS, CSS, WebGL, Processing, Unity, GenAI, and LLM, incorporating captivating visuals through animations and interactions.
 
-** HOW CAN ANIMATIONS TELL A STORY? **
+*HOW CAN ANIMATIONS TELL A STORY?*
 
 Animation creates anticipation and surprises the user. Animations and interactions keep users' attention on the website and encourage them to explore further.
 Animations and interactions not only enhance user engagement but can also solve design or technical challenges.
