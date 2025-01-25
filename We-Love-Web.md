@@ -2,73 +2,83 @@
 
 ## Nicolas Garnier
 
-*About Nicolas Garnier*
+**Over Nicolas Garnier**  
 
-Nicolas started freelancing in 2018. He collaborates with agencies, products, and start-ups on websites, apps, and everything related to code. His main focus is on animations and interactions.
-He builds stunning websites using technologies such as JS, CSS, WebGL, Processing, Unity, GenAI, and LLM, incorporating captivating visuals through animations and interactions.
+Nicolas begon in 2018 als freelancer. Hij werkt samen met bureaus, bedrijven en start-ups aan websites, apps en alles wat met code te maken heeft. Zijn specialisatie ligt bij animaties en interacties.  
+Hij maakt prachtige websites met technologieën zoals JS, CSS, WebGL, Processing, Unity, GenAI en LLM, en creëert boeiende visuele ervaringen met animaties en interacties.  
 
-*HOW CAN ANIMATIONS TELL A STORY?*
+---
 
-Animation creates anticipation and surprises the user. Animations and interactions keep users' attention on the website and encourage them to explore further.
-Animations and interactions not only enhance user engagement but can also solve design or technical challenges.
+**HOE KUNNEN ANIMATIES EEN VERHAAL VERTELLEN?**  
 
-Let's take a look at some of the websites Nicolas has worked on:
+Animaties wekken verwachtingen op en verrassen de gebruiker. Ze houden de aandacht vast en stimuleren gebruikers om verder te ontdekken op een website.  
+Animaties en interacties vergroten niet alleen de betrokkenheid, maar kunnen ook helpen bij het oplossen van ontwerp- of technische uitdagingen.  
 
-Vita
-Type: Architecture studio
-Vibe: Modern, elegant, refined
-Website: [Vita Architecture](https://vitaarchitecture.com/)
+Hier zijn enkele voorbeelden van websites waaraan Nicolas heeft gewerkt:  
 
-When you open the website, the first thing you see is the portal, shaped like an arch that mirrors the company's logo. This portal is not only an eye-catcher but also functions as a gateway to a video showcasing the company. A button on the right side of the portal hints that there's something to discover behind it.
+---
 
-As you scroll down the website, you’ll notice several animations, such as text and images appearing.
+**Vita**  
+**Type:** Architectenstudio  
+**Sfeer:** Modern, elegant, verfijnd  
+**Website:** [[Vita Architecture](https://vitaarchitecture.com/)](https://vitaarchitecture.com/)  
 
-On the [projects page](https://vitaarchitecture.com/projects/), you’ll find the various projects this company has worked on. What could have been a long, monotonous list is made more engaging through a playful scroll interaction that keeps the user engaged and motivates them to interact with the website. Highlighted text also helps clarify which project the user is currently viewing.
+Bij het openen van de website zie je als eerste een portaal in de vorm van een boog, dat het logo van het bedrijf weerspiegelt. Dit portaal trekt niet alleen de aandacht, maar fungeert ook als een toegangspoort naar een video waarin het bedrijf wordt gepresenteerd. Een knop aan de rechterkant van het portaal hint dat er iets te ontdekken valt.  
 
-Lief Amsterdam
-Type: Event hosting, room rentals
-Vibe: Playful, quirky, fun, raw, creative
-Website: [Lief Amsterdam](https://liefamsterdam.nl/)
+Als je naar beneden scrolt, zie je verschillende animaties, zoals tekst en afbeeldingen die verschijnen.  
 
-This website sets the tone right from the loading screen. Lief Amsterdam’s logo is presented in a playful way as the page loads. Once loaded, a video showcasing the company’s offerings begins automatically, with a small text at the bottom centre that says “scroll,” inviting users to discover more.
+Op de [[projectenpagina](https://vitaarchitecture.com/projects/)](https://vitaarchitecture.com/projects/) staan de verschillende projecten waaraan dit bedrijf heeft gewerkt. Wat anders een saaie, lange lijst had kunnen zijn, wordt levendiger gemaakt door een speelse scroll-interactie die de gebruiker betrokken houdt en uitnodigt om de website verder te verkennen. Door gebruik van geaccentueerde tekst wordt duidelijk welk project de gebruiker op dat moment bekijkt.  
 
-The website features many interactions and animations, with much of the content triggered by scrolling, such as text appearing and disappearing. Here too, highlighted text draws attention to certain words or sections.
+---
 
-On the [areas page](https://liefamsterdam.nl/areas), you can view pictures and information about the spaces available for rent. The images have a bouncy animation, while the accompanying text is static, with only a simple fade-in/out transition when switching between spaces.
+**Lief Amsterdam**  
+**Type:** Evenementenlocatie en ruimteverhuur  
+**Sfeer:** Speels, eigenzinnig, leuk, rauw, creatief  
+**Website:** [[Lief Amsterdam](https://liefamsterdam.nl/)](https://liefamsterdam.nl/)  
 
-Animations may not suit every client. They can sometimes feel overwhelming or distracting, and some clients may simply prefer a website that straightforwardly showcases their product or service.
-It’s not just about what the client wants—think about your target audience. For example, when visiting your bank’s website, you likely aren't looking for flashy animations. You just want the information you need, quickly and clearly, without extra steps or distractions.
+Deze website zet meteen de toon met het laadscherm. Het logo van Lief Amsterdam wordt op een speelse manier weergegeven terwijl de pagina laadt. Na het laden begint automatisch een video die de diensten van het bedrijf toont, met onderaan de tekst “scroll,” die gebruikers uitnodigt om meer te ontdekken.  
 
-When using animations, KNOW YOUR AUDIENCE!
+De website bevat veel interacties en animaties. Veel content wordt geactiveerd door te scrollen, zoals tekst die verschijnt en verdwijnt. Ook hier trekt geaccentueerde tekst aandacht naar specifieke woorden of secties.  
 
-To give a contrasting example:
+Op de [[ruimtes-pagina](https://liefamsterdam.nl/areas)](https://liefamsterdam.nl/areas) kun je foto’s en informatie bekijken over de beschikbare verhuurruimtes. De beelden hebben een speelse bounce-animatie, terwijl de begeleidende tekst statisch blijft en slechts eenvoudig in- of uitfadeert bij het wisselen van ruimtes.  
 
-Alcest
-Type: Music/art
-Vibe: Artistic
-Website: [Alcest](https://alcestmusic.com/)
+---
 
-This design is much more peaceful compared to the previous examples. There’s a clear focus on the artistic vibe, with the art itself taking centre stage. The interactions are very smooth, complementing the experience without overwhelming it.
+**Houd rekening met de doelgroep bij animaties!**  
+Animaties passen niet bij elke klant. Soms kunnen ze overweldigend of afleidend zijn, en sommige klanten willen gewoon een website die hun product of dienst direct laat zien. Het gaat niet alleen om wat de klant wil—denk ook aan het publiek.  
+Bijvoorbeeld: op de website van je bank wil je waarschijnlijk geen flitsende animaties. Je wilt snel en duidelijk de informatie vinden die je zoekt, zonder onnodige stappen of afleidingen.  
 
-Notably, the navbar is fixed in place, while the background changes as you scroll. In some sections of the website, it changes the layout, the text changes colour, and opacity, or is highlighted with a white background, such as in the list of tour dates.
+---
 
-However, the animations and interactions on this website are minimal, fitting the overall tone.
+**[Alcest](https://alcestmusic.com/)**  
+**Type:** Muziek/kunst  
+**Sfeer:** Artistiek  
+**Website:** [Alcest](https://alcestmusic.com/)  
 
-A brand WILL be associated with its website, so when creating such websites make sure to check/know the following things before starting.
+Deze website heeft een veel rustiger ontwerp dan de vorige voorbeelden. Er ligt een duidelijke focus op de artistieke sfeer, waarbij de kunst centraal staat. De interacties zijn soepel en vullen de ervaring aan zonder te overheersen.  
 
-Know your target audience.
-How would things look in real life? -> Think of blur, shadow, size, etc.
-How to keep ur user interested.
-Word use is very important to guide a user through the websites and interactions.
-Use different states for buttons
-Animation takes time, and time is money. (does it fit within the budget)
-Broken interactions WILL be associated with the brand as well (will not be in a positive way)
-Conclusion
-Animations and interactions are an extension of an original intent.
+Opvallend is dat de navigatiebalk vast op zijn plek blijft, terwijl de achtergrond verandert bij het scrollen. In sommige secties verandert de layout: de tekst krijgt een andere kleur, verandert in transparantie, of wordt benadrukt met een witte achtergrond, zoals bij de lijst met tourdata.  
 
-Be open-minded
+De animaties en interacties zijn hier minimaal, passend bij de algehele sfeer.  
 
-Be ready to spend a lot of time on it.
+---
+
+**Een merk wordt geassocieerd met zijn website, dus zorg ervoor dat je vooraf rekening houdt met het volgende:**  
+- Ken je doelgroep.  
+- Hoe ziet iets eruit in het echt? Denk aan schaduw, onscherpte, grootte, enz.  
+- Hoe houd je de gebruiker geïnteresseerd?  
+- Het taalgebruik is cruciaal om de gebruiker door de website en interacties te leiden.  
+- Gebruik verschillende staten voor knoppen.  
+- Animaties kosten tijd, en tijd kost geld (past het binnen het budget?).  
+- Gebroken interacties worden ook aan het merk gekoppeld (en dat is niet positief).  
+
+---
+
+**Conclusie:**  
+Animaties en interacties zijn een verlengstuk van de oorspronkelijke intentie.  
+
+- Wees open-minded.  
+- Wees bereid er veel tijd aan te besteden.
 
 ## Emiel van Betsbrugge
 
