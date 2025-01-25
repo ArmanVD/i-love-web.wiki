@@ -3,6 +3,7 @@
 ## Nicolas Garnier
 
 **About Nicolas Garnier**
+
 Nicolas started freelancing in 2018, collaborating with agencies, products, and start-ups on websites, apps, and everything related to code. His main focus is on animations and interactions.
 Using technologies such as JS, CSS, WebGL, Processing, Unity, GenAI, and LLM, he builds stunning websites, incorporating captivating visuals through animations and interactions.
 
