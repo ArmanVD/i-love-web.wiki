@@ -16,7 +16,7 @@ Van pitch tot productie
 
 ---
 
-### **1. Pitch:**  
+**1. Pitch:**  
 **Inhoud:**  
 - Wie  
 - Hoe  
@@ -38,7 +38,7 @@ Van pitch tot productie
 
 ---
 
-### **2. Verkenning (Discovery):**  
+ **2. Verkenning (Discovery):**  
 **Inhoud:**  
 - Behandelen van de grootste vragen rondom de bouw  
 
@@ -48,7 +48,7 @@ Van pitch tot productie
 
 ---
 
-### **3. Ontwerp & Vroege Ontwikkeling:**  
+ **3. Ontwerp & Vroege Ontwikkeling:**  
 **Inhoud:**  
 - Statement of Work (SOW) ondertekenen  
 - Schattingen maken  
@@ -57,7 +57,7 @@ Van pitch tot productie
 
 ---
 
-### **4. Ontwikkeling:**  
+ **4. Ontwikkeling:**  
 **Proces:**  
 1. Snel en globaal de volledige flow opzetten  
 2. Fix Fix Fix Fix Fix  
@@ -79,7 +79,7 @@ Van pitch tot productie
 
 ---
 
-### **5. Kwaliteitscontrole (QA):**  
+ **5. Kwaliteitscontrole (QA):**  
 **Inhoud:**  
 - Functionele QA  
 - Taalcontrole (LQA)  
@@ -101,7 +101,7 @@ Van pitch tot productie
 
 ---
 
-### **7. Terugblik:**  
+ **7. Terugblik:**  
 **Inhoud:**  
 - Wat moeten we blijven doen?  
 - Wat moeten we stoppen?  
