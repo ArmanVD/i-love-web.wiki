@@ -92,7 +92,7 @@ Van pitch tot productie
 
 ---
 
-### **6. Lancering:**  
+**6. Lancering:**  
 **Inhoud:**  
 - Met één druk op de knop  
 
