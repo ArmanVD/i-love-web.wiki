@@ -113,7 +113,6 @@ Van pitch tot productie
 - Kwaliteit is altijd het einddoel  
 - Blijf experimenteren  
 - Maak het internet weer leuk  
-- Jullie kunnen dit, jullie zijn op de juiste plek!  
 
 ## Dion Pieters
 
