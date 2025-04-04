@@ -9,9 +9,13 @@
 * Ik weet wat het doel van package.json is en heb hier aanpassingen in gemaakt
 > 2 punten : [Code](https://github.com/ArmanVD/the-web-is-for-everyone-interactive-functionality/blob/db8ffeb475e25c1d58a747346d35616c32cc7363/package.json#L12C21-L12C31)
 * Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js
+> 2 punten : [Code](https://github.com/ArmanVD/the-web-is-for-everyone-interactive-functionality/blob/db8ffeb475e25c1d58a747346d35616c32cc7363/server.js#L1C1-L11C29)
 * Ik kan met commando’s in de terminal een NodeJS project stoppen en starten
+> 3 punten : `npm start` en `npm run dev`
 * Ik weet waarom ik mijn NodeJS project regelmatig moet herstarten en kan dit uitleggen
+> 3 punten : Als er aanpassingen zijn in je server.js moet je de server eerst herstarten voordat deze zischtbaar zijn. Ik gebruik `nodemon` om dit automatisch te doen. Nodemon monitort of er een .js bestand wordt opgeslagen, zodra dit gebeurt start die automatisch de server opnieuw op.
 * Ik heb een strategie voor debuggen in NodeJS
+> 
 * Ik kan uitleggen wat Express.js doet en waarom het nodig is om met NodeJS een website te bouwen
 * Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken
 * Ik weet wat request en response argumenten zijn in een functie voor het laden van data
