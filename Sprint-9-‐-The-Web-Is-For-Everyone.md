@@ -19,9 +19,11 @@
 * Ik kan uitleggen wat Express.js doet en waarom het nodig is om met NodeJS een website te bouwen
 > 1 punt : Ik weet dat het een framework is en dat die essentieel is voor de website. Ik weet alleen niet zo goed wat deze beter doet dan anderen, en/of dat dit de enige framework is die gebruikt kan worden met liquid
 * Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken
-> 3 punten : 
+> 3 punten : [Code](https://github.com/ArmanVD/the-web-is-for-everyone-interactive-functionality/blob/db8ffeb475e25c1d58a747346d35616c32cc7363/server.js#L41) 
 * Ik weet wat request en response argumenten zijn in een functie voor het laden van data
+> 2 punten : Ik begrijp dat je een request doet aan de server en daar een response terug van wil krijgen
 * Ik heb gebruik gemaakt van een request parameter om specifieke data te laden
+> 3 punten : [Code](https://github.com/ArmanVD/the-web-is-for-everyone-interactive-functionality/blob/db8ffeb475e25c1d58a747346d35616c32cc7363/server.js#L71)
 * Ik kan uitleggen wat Liquid doet en waarom het nodig is om met Express.js een website te maken
 * Ik weet hoe ik data naar Liquid verstuur om dit te gebruiken bij het renderen van een pagina
 * Ik weet hoe ik Liquid filters toe kan passen en waar ik kan vinden hoe die werken
