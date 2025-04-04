@@ -25,17 +25,32 @@
 * Ik heb gebruik gemaakt van een request parameter om specifieke data te laden
 > 3 punten : [Code](https://github.com/ArmanVD/the-web-is-for-everyone-interactive-functionality/blob/db8ffeb475e25c1d58a747346d35616c32cc7363/server.js#L71)
 * Ik kan uitleggen wat Liquid doet en waarom het nodig is om met Express.js een website te maken
+> 3 punten : Liquid is de template engine, hier kan je de opgehaalde data dynamisch in opvragen. 
 * Ik weet hoe ik data naar Liquid verstuur om dit te gebruiken bij het renderen van een pagina
+> 3 punten : [Code](https://github.com/ArmanVD/the-web-is-for-everyone-interactive-functionality/blob/main/views/index.liquid)
 * Ik weet hoe ik Liquid filters toe kan passen en waar ik kan vinden hoe die werken
+> 3 punten : [Code](https://github.com/ArmanVD/the-web-is-for-everyone-interactive-functionality/blob/db8ffeb475e25c1d58a747346d35616c32cc7363/views/radio-template.liquid#L4)
 * Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een Liquid view
+> 3 punten : [Code](https://github.com/ArmanVD/the-web-is-for-everyone-interactive-functionality/blob/db8ffeb475e25c1d58a747346d35616c32cc7363/server.js#L41)
 * Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een Liquid view om HTML te renderen
+> 2 punten : [Code](https://github.com/ArmanVD/the-web-is-for-everyone-interactive-functionality/blob/db8ffeb475e25c1d58a747346d35616c32cc7363/views/radio-template.liquid#L117)
 * Ik kan in Liquid een controle maken waarmee een image niet getoond wordt als deze niet in de database is ingevuld
+> 1 punt
 * Ik heb een strategie voor debuggen in Liquid
+> 3 punten
 * Ik kan data fetchen uit een REST API
+> 3 punten
 * Ik snap het verschil tussen HTTP requests van de methodes GET en POST
+> 3 punten
 * Ik kan data uit een REST API filteren of sorteren
+> 3 punten
 * Ik snap wat het async keyword doet in JavaScript code
+> 2 punten
 * Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
+> 3 punten
 * Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
+> 3 punten
 * Ik kan formulier data die is ge-POST opslaan in een variabele op de server en gebruiken bij het renderen van een pagina
+> 1 punt
 * Ik kan formulier data die is ge-POST door middel van een POST of PATCH HTTP request opslaan in de REST API
+> 1 punt
