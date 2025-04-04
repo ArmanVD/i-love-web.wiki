@@ -15,9 +15,11 @@
 * Ik weet waarom ik mijn NodeJS project regelmatig moet herstarten en kan dit uitleggen
 > 3 punten : Als er aanpassingen zijn in je server.js moet je de server eerst herstarten voordat deze zischtbaar zijn. Ik gebruik `nodemon` om dit automatisch te doen. Nodemon monitort of er een .js bestand wordt opgeslagen, zodra dit gebeurt start die automatisch de server opnieuw op.
 * Ik heb een strategie voor debuggen in NodeJS
-> 
+> 2 punten : Ik probeer veel gebruik te maken van [console.log](https://github.com/ArmanVD/the-web-is-for-everyone-interactive-functionality/blob/db8ffeb475e25c1d58a747346d35616c32cc7363/server.js#L72C3-L73C56), zodat ik kan zien wat er eventueel misgaat. Soms bergijp ik alleen niet heel goed wat er precies misgaat. 
 * Ik kan uitleggen wat Express.js doet en waarom het nodig is om met NodeJS een website te bouwen
+> 1 punt : Ik weet dat het een framework is en dat die essentieel is voor de website. Ik weet alleen niet zo goed wat deze beter doet dan anderen, en/of dat dit de enige framework is die gebruikt kan worden met liquid
 * Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken
+> 3 punten : 
 * Ik weet wat request en response argumenten zijn in een functie voor het laden van data
 * Ik heb gebruik gemaakt van een request parameter om specifieke data te laden
 * Ik kan uitleggen wat Liquid doet en waarom het nodig is om met Express.js een website te maken
