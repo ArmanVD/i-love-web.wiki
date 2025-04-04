@@ -7,7 +7,7 @@
 * Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt
 > 3 punten
 * Ik weet wat het doel van package.json is en heb hier aanpassingen in gemaakt
-> 2 punten : https://github.com/ArmanVD/the-web-is-for-everyone-interactive-functionality/blob/db8ffeb475e25c1d58a747346d35616c32cc7363/package.json#L12C21-L12C31
+> 2 punten : [Code](https://github.com/ArmanVD/the-web-is-for-everyone-interactive-functionality/blob/db8ffeb475e25c1d58a747346d35616c32cc7363/package.json#L12C21-L12C31)
 * Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js
 * Ik kan met commando’s in de terminal een NodeJS project stoppen en starten
 * Ik weet waarom ik mijn NodeJS project regelmatig moet herstarten en kan dit uitleggen
